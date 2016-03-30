@@ -1,2 +1,2 @@
 Reference Docs:
-* [[Global Variable| Globals]]
+* [[Global Variables| Globals]]
