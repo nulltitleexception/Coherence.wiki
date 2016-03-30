@@ -1,1 +1,2 @@
-Welcome to the Coherence wiki!
+Reference Docs:
+* [[Global Variables| Globals]]
