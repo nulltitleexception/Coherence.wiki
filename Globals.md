@@ -1,5 +1,3 @@
-Global Variables:
-
 | id             | type   | valid values (if non-obvious) | purpose                                                        |
 |----------------|--------|-------------------------------|----------------------------------------------------------------|
 | cursor         | string | normal, disabled, hidden      | cursor mode (whether it should be shown, etc)                  |
